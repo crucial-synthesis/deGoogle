@@ -75,6 +75,7 @@ They scan our emails, store what we search when we're using their search engine,
   * [Sync.com](https://www.sync.com/)
   * [Tresorit](https://tresorit.com/)
   * [Syncthing](https://github.com/syncthing/syncthing/tree/master)
+  * [InlineStyle](https://www.inlinestyle.it/)
 
 
 **Chrome OS**
