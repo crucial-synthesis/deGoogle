@@ -232,3 +232,4 @@ I have one little advice. If you can don't use any of the alternatives that are 
   * [De-Googling Your Life](https://www.invidio.us/watch?v=PT08J2STp3M)
   * [Is Google Maps a Threat to Privacy?](https://itstillworks.com/google-maps-threat-privacy-2657.html)
   * [Google Photos: Should you be worried about privacy?](https://www.androidauthority.com/google-photos-worried-privacy-616339/)
+  * [Compare Gmail alternatives and check who owns each service](https://altworthy.com/alternatives/gmail)
